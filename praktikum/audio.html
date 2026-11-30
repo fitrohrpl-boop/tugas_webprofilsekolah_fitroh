@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>VIDEO</title>
+</head>
+
+<body>
+    <!--video dengan multiple format(untuk kompatibilitas browser)--> <video width="640" height="360" controls autoplay
+        muted loop poster="images/WIN_20261013_07_52_53_Pro.jpg">
+        <source src="video/videoplayback.mp4" type="video/mp4">
+        <!--Pesan fallback untuk browser yang tidak mendukung-->
+        <p>Browser Anda tidak mendukung video HTML5
+            <a href="video/videoplayback.mp4">Unduh Video</a>
+        </p>
+    </video>
+</body>
+
+<body>
+    <!--audio sederhana-->
+    <audio src="/audio/Pamit Rabi - LAVORA Ft Ajeng Febria (Official Music Video).mp3" controls></audio>
+    <!--Audio dengan multiple format-->
+    <audio controls loop>
+        <source src="/audio/Pamit Rabi - LAVORA Ft Ajeng Febria (Official Music Video).mp3" type="audio/mp3">
+        <!--Kode ini digunakan hanya jika ada file bertipe .ogg-->
+        <source src="/audio/Pamit Rabi - LAVORA Ft Ajeng Febria (Official Music Video).mp3" type="audio/ogg">
+        <p>Browser Anda tidak mendukung audio HTML5.</p>
+    </audio>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nk6X3MqM5Cg?si=I0nl6dED3Q98HkMn"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63192.26800979918!2d112.49003268032502!3d-8.150575997389797!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7899197a650a63%3A0x8bc47b8aa30ef868!2sPasar%20Ngebruk%2C%20Sumberpucung!5e0!3m2!1sid!2sid!4v1792544243004!5m2!1sid!2sid"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+</html>
